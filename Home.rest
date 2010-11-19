@@ -1,6 +1,7 @@
 =============
 Django-shop wiki
 =============
+* [[Intro page]]
 
 
 Wiki guidelines
