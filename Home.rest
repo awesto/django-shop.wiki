@@ -1,0 +1,7 @@
+====================
+Django-shop wiki guidelines
+====================
+
+* Please always use reStructuredText
+* Always write in English
+* ?
