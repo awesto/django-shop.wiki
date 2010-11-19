@@ -1,6 +1,10 @@
-====================
-Django-shop wiki guidelines
-====================
+=============
+Django-shop wiki
+=============
+
+
+Wiki guidelines
+----------------------
 
 * Please always use reStructuredText
 * Always write in English
