@@ -1,13 +1,9 @@
-===============
-Roadmap / TODO
-===============
-
 Version 1.0
 ============
 
 For the first release, we need to have at least the following features ready (written, tested, documented):
 
-* A paypal payment module in core. The rest should be shipped outside of the shop, but there must at least be one real payment module in core, and paypal seems like the best bet.
+* A merchant payment module in core. The rest should be shipped outside of the shop, but there must at least be one real payment module in core, and merchant seems like the best bet since it already provides a lot of options for payment (see their project page: https://github.com/agiliq/merchant)
 * A fully functional checkout process, allowing to place an order for at least one shop item, including taxes payment, delivery...
 * South migrations are created for the first time (no sense in maintaining them during development, since models change often)
 
