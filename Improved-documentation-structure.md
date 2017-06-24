@@ -1,29 +1,34 @@
 Starting point for a better documentation structure. Proposal from @racitup:
 It also really needs annotating with change history, especially settings (e.g. "Changed in v0.10.1").
 
-Architecture
-a. Description of Django, CMS, admin, Angular, bootstrap, SASS, Haystack & DRF integration
-b. Features
-c. Exclusions/ ToDo list (link to reserved github issue number?)
-d. Compatibility (python, django, CMS, DRF, etc..)
-Required component installation & what they're used for
-a. python
-b. node / npm
-c. other (redis & elasticsearch?)
-Database integration
-a. Migrations
-b. Fixtures - items to include all CMS plugins & CMS shop pages (i.e. search, watch-list, cart, checkout, etc..)
-Minimum requirements
-a. Settings
-b. URLs
-c. CMS Templates
-d. Styling
-Customisation
-a. Models & admin
-b. Product Categories
-c. Overriding Templates & Styling
-d. Modifiers
-e. Serialisers
-f. Search
+### Architecture
+1. . Description of Django, CMS, admin, Angular, bootstrap, SASS, Haystack & DRF integration
+2. Features
+3. Exclusions/ ToDo list (link to reserved github issue number?)
+4. Compatibility (python, django, CMS, DRF, etc..)
+
+### Required component installation & what they're used for
+1. python
+2. node / npm
+3. other (redis & elasticsearch?)
+
+### Database integration
+1. Migrations
+2. Fixtures - items to include all CMS plugins & CMS shop pages (i.e. search, watch-list, cart, checkout, etc..)
+
+### Minimum requirements
+1. Settings
+2. URLs
+3. CMS Templates
+4. Styling
+
+### Customisation
+1. Models & admin
+2. Product Categories
+3. Overriding Templates & Styling
+4. Modifiers
+5. Serialisers
+6. Search
+
 Known external plugins (& degree of recommendation) e.g. Paypal, currencies, modifiers..
 If you let me know where the best place to put it is, I may even be able to contribute a draft!
