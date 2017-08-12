@@ -36,3 +36,6 @@ Feel free to extend this list with everything coming to your mind, especially to
 * Better integration of docstrings using Sphinx
 * How to handle forms during checkout
 * How does client-side form validation work
+* Creating a marketplace with django-SHOP
+* Handle taxes, including different rates per item and delivery country
+* Filtering products by tags
