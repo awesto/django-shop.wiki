@@ -32,4 +32,7 @@ Feel free to extend this list with everything coming to your mind, especially to
 * How to handle items in stock using AddToCartSerializer
 * How to contribute and report bugs
 * PEP8 and additional style guide
-* 
+* How to write Cart modifiers and what shall they do
+* Better integration of docstrings using Sphinx
+* How to handle forms during checkout
+* How does client-side form validation work
