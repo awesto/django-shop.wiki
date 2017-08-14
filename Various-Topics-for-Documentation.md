@@ -39,3 +39,5 @@ Feel free to extend this list with everything coming to your mind, especially to
 * Creating a marketplace with django-SHOP
 * Handle taxes, including different rates per item and delivery country
 * Filtering products by tags
+* Roadmap to future features
+* Release note management
