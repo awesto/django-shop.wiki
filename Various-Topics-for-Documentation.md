@@ -41,3 +41,8 @@ Feel free to extend this list with everything coming to your mind, especially to
 * Filtering products by tags
 * Roadmap to future features
 * Release note management
+* Multi-Vendor sites
+* Quantity management
+* Editable product detail views
+* Create an EAV for another shop
+* Create a shipping provider connection
